@@ -1,0 +1,4 @@
+node_modules/
+build-deck.js
+package*.json
+slides/
